@@ -29,5 +29,3 @@ Banyak orang—terutama mahasiswa dan penghuni hunian dengan lahan terbatas—in
 
 ## 👩‍🎨 Penulis
 **Alma Mutiara Fadillah Manik** — Mahasiswa D3 Rekayasa Perangkat Lunak Aplikasi, Fakultas Ilmu Terapan, Telkom University.
-
-Tinggal tempel di `README.md` repository `terraspace`, klik **Preview** untuk memastikan tampilannya sudah rapi, lalu klik **Commit changes...**[cite: 6]. Mau lanjut bikin **Profile README** (`emyuti4/emyuti4`) atau rapikan hal lainnya?
